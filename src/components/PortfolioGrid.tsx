@@ -39,7 +39,7 @@ const projects = [
         title: "Jaypee Dental",
         category: "Healthcare",
         description: "Patient-centric booking platform and digital marketing for a premier dental clinic.",
-        image: "https://images.unsplash.com/photo-1629909606655-d2638a911a2f?auto=format&fit=crop&q=80&w=800",
+        image: "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&q=80&w=800",
         stats: "50% Reduction in No-shows"
     },
     {
